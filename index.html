@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head> <meta name="theme-color" content="#0b1220">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Savings">
+<link rel="apple-touch-icon" href="icons/icon-192a.png">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lee chae min — Savings Account (KRW)</title>
+  <link rel="stylesheet" href="style.css" />
+</head><link rel="manifest" href="manifest.webmanifest">
+<script>
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("./service-worker.js");
+  }
+</script><body><p style="color:white">Icon test:</p>
+<img src="./icons/icon-192a.png" style="width:50px;height:50px;border:1px solid #fff"><div id="splash" class="splash">
+  <div class="splash-card">
+    <img src="icons/icon-192a.png" alt="Savings Wallet" class="splash-icon">
+    <div class="splash-title">Lee chae min</div>
+    <div class="splash-sub">Savings Wallet · KRW (₩)</div>
+  </div>
+</div>
+  <div class="app">
+    <header>
+      <h1>Savings Account</h1>
+      <p class="sub">Owner: <strong>Lee chae min</strong> · Currency: <strong>KRW (₩)</strong></p>
+    </header>
+
+    <section class="card balance-card">
+      <div>
+        <div class="label">Current Balance</div>
+        <div id="balance" class="balance">₩0</div>
+      </div>
+      <button id="resetBtn" class="secondary">Reset</button>
+    </section>
+
+    <section class="card">
+      <h2>Make a transaction</h2>
+      <div class="row">
+        <label>
+          Amount (KRW)
+          <input id="amount" type="number" inputmode="numeric" min="0" step="1" placeholder="e.g. 10000" />
+        </label>
+      </div>
+
+      <div class="actions">
+        <button id="depositBtn">Deposit</button>
+        <button id="withdrawBtn" class="danger">Withdraw</button>
+      </div>
+
+      <p id="msg" class="msg" aria-live="polite"></p>
+    </section>
+
+    <section class="card">
+      <h2>History</h2>
+      <ul id="history" class="history"></ul>
+    </section>
+
+    <footer>
+      <small>Lee chae min · Savings Account App</small>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body><div id="splash" class="splash">
+  <div class="splash-card">
+    <img src="icons/icon-192a.png" alt="Savings Wallet" class="splash-icon">
+    <div class="splash-title">Lee chae min</div>
+    <div class="splash-sub">Savings Wallet · KRW (₩)</div>
+  </div>
+</div>
+</html>

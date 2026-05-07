@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <!-- Background -->
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="100%" stop-color="#111A2E"/>
+    </linearGradient>
+
+    <!-- Wallet body gradient -->
+    <linearGradient id="wallet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E2A44"/>
+      <stop offset="100%" stop-color="#141D31"/>
+    </linearGradient>
+
+    <!-- Orange accent -->
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFB04A"/>
+      <stop offset="100%" stop-color="#FF8A00"/>
+    </linearGradient>
+
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+  </defs>
+
+  <!-- Rounded background -->
+  <rect width="512" height="512" rx="110" fill="url(#bg)"/>
+
+  <!-- subtle glow blob -->
+  <circle cx="150" cy="130" r="90" fill="#FF8A00" opacity="0.10" filter="url(#soft)"/>
+  <circle cx="392" cy="370" r="110" fill="#2F6BFF" opacity="0.06" filter="url(#soft)"/>
+
+  <!-- Wallet -->
+  <g filter="url(#shadow)">
+    <!-- back pocket -->
+    <rect x="120" y="152" width="300" height="220" rx="44" fill="#0E1628" opacity="0.85"/>
+
+    <!-- main wallet body -->
+    <rect x="104" y="176" width="324" height="220" rx="52" fill="url(#wallet)" stroke="#2B3A5E" stroke-width="6"/>
+
+    <!-- top lip -->
+    <path d="M154 176h224c22 0 40 18 40 40v10H114v-10c0-22 18-40 40-40z"
+          fill="#0F182B" opacity="0.95"/>
+
+    <!-- orange strap -->
+    <rect x="300" y="224" width="128" height="92" rx="26" fill="url(#accent)"/>
+
+    <!-- strap button -->
+    <circle cx="344" cy="270" r="14" fill="#0B1220" opacity="0.85"/>
+    <circle cx="344" cy="270" r="6" fill="#FFFFFF" opacity="0.75"/>
+
+    <!-- front card slot -->
+    <rect x="138" y="248" width="156" height="44" rx="18" fill="#0B1220" opacity="0.45"/>
+
+    <!-- won symbol badge -->
+    <g>
+      <circle cx="214" cy="330" r="54" fill="#0B1220" opacity="0.55" stroke="#FF8A00" stroke-width="6"/>
+      <text x="214" y="352"
+            text-anchor="middle"
+            font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif"
+            font-size="64"
+            font-weight="900"
+            fill="#FF8A00">₩</text>
+    </g>
+  </g>
+</svg>
